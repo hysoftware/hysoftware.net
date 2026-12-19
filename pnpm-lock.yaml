@@ -65,7 +65,7 @@ importers:
         version: 22.3.0(@angular/compiler@22.3.0)(typescript@6.0.3)
       '@cypress/schematic':
         specifier: 6.0.0
-        version: 6.0.0(@angular/cli@22.3.0(chokidar@6.0.0))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(cypress@16.5.1)
+        version: 6.0.0(@angular/cli@22.3.0(chokidar@6.0.0))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(cypress@16.6.0)
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.15.0(supports-color@8.1.1))
@@ -76,8 +76,8 @@ importers:
         specifier: 22.8.0
         version: 22.8.0(eslint@10.15.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript-eslint@8.73.0(eslint@10.15.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)
       cypress:
-        specifier: 16.5.1
-        version: 16.5.1
+        specifier: 16.6.0
+        version: 16.6.0
       eslint:
         specifier: ^10.15.0
         version: 10.15.0(supports-color@8.1.1)
@@ -2244,8 +2244,8 @@ packages:
     resolution: {integrity: sha512-DH0Bqq3DNp5tdOReuNyAA+Ev4Y2GS5FMbZpeTLP6C4CDi0h5nL0BmUPChXw3o/qbHLDWHl49sbNqQVY7bMSDdw==}
     engines: {node: '>=20.19.0'}
 
-  cypress@16.5.1:
-    resolution: {integrity: sha512-zKJQmgiF8ADn6i9kzgv2RaJqUr26JIEWNk/MwcPXE9Wnv1Ekq43oTvT/FGnrcEBCgez5Y+GGDzmvdUpZWiJ2xg==}
+  cypress@16.6.0:
+    resolution: {integrity: sha512-a/abeiS3Knz+V7WJU7pXGfgBoQTOP2T2Syq0y5pFStHZ7a92ojE0xw9v1L8fXCnUuPEsv+Hb300HRDPjizDKXw==}
     engines: {node: ^22.0.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
 
@@ -4334,11 +4334,11 @@ snapshots:
       tough-cookie: 5.1.2
       tunnel-agent: 0.6.0
 
-  '@cypress/schematic@6.0.0(@angular/cli@22.3.0(chokidar@6.0.0))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(cypress@16.5.1)':
+  '@cypress/schematic@6.0.0(@angular/cli@22.3.0(chokidar@6.0.0))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(cypress@16.6.0)':
     dependencies:
       '@angular/cli': 22.3.0(chokidar@6.0.0)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)
-      cypress: 16.5.1
+      cypress: 16.6.0
       jsonc-parser: 3.3.1
       rxjs: 7.8.2
 
@@ -5708,7 +5708,7 @@ snapshots:
 
   css-what@8.0.0: {}
 
-  cypress@16.5.1:
+  cypress@16.6.0:
     dependencies:
       '@cypress/request': 4.0.1
       '@cypress/xvfb': 1.2.4(supports-color@8.1.1)
