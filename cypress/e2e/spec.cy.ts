@@ -27,4 +27,12 @@ describe('My First Test', () => {
       expect(values).contains('noreferrer');
     });
   });
+  it('GPG public key should be displayed', () => {
+    const btn = cy.getMiscLinks().filter('[href="pubkey.gpg"]');
+    btn.should('be.visible').invoke('removeAttr', 'target').click();
+    cy.location('pathname').should('eq', '/pubkey.gpg');
+    cy.readFile('public/pubkey.gpg', 'utf8').then((expectedKey) => {
+      cy.get('pre').invoke('text').should('eq', expectedKey);
+    });
+  });
 });

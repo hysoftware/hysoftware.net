@@ -1,10 +1,9 @@
 import { Injectable } from '@angular/core';
 import { IconDefinition } from '@fortawesome/angular-fontawesome';
-import { faFileCode, faFile } from '@fortawesome/free-solid-svg-icons';
+import { faFileCode, faFile, faKey } from '@fortawesome/free-solid-svg-icons';
 import {
   faGithub,
   faGitlab,
-  faKeybase
 } from '@fortawesome/free-brands-svg-icons';
 
 interface Link {
@@ -28,11 +27,6 @@ export class LinkList {
       link: 'https://gitlab.com/hiroaki-yamamoto',
       name: 'Gitlab',
     },
-    {
-      icon: faKeybase,
-      link: 'https://keybase.io/hyamamoto',
-      name: 'Keybase'
-    }
   ];
   public readonly miscList: Link[] = [
     {
@@ -44,6 +38,11 @@ export class LinkList {
       icon: faFile,
       link: 'https://www.canva.com/design/DADks8eRENo/4npkcNMd5b5OSyFNTXXMvw/view',
       name: 'Resume about me'
+    },
+    {
+      icon: faKey,
+      link: 'pubkey.gpg',
+      name: 'PGP Public Key'
     },
   ];
 }
